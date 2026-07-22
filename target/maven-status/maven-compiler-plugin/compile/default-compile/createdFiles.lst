@@ -1,0 +1,6 @@
+com\mycompany\proyectocrud\dao\UsuarioDAO.class
+com\mycompany\proyectocrud\principal\Main.class
+com\mycompany\proyectocrud\Proyectocrud.class
+com\mycompany\proyectocrud\conexion\ConexionBD.class
+com\mycompany\proyectocrud\modelo\Usuarioop.class
+com\mycompany\proyectocrud\modelo\Usuario.class
